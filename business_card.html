@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+            background-image: url(background-image.jpg);
+            background-size: cover;
+            display: flex;
+            justify-content: cemter;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card{
+            width: 300px;
+            height: 400px;
+            perspective: 1000px;
+            width: 300px;
+            border-radius: 10px;
+            margin: auto;
+        }
+
+        .card-inner{
+            transition: transform 2s;
+            transform-style: preserve-3d;
+            position: relative;
+            width: 100%;
+            height: 100%;
+            box-shadow: 0 10px 40px 0 rgb(0, 0, 0, .5);
+            border-radius: 10px;
+        }
+
+        .card:hover .card-inner{
+            transform: rotateY(180deg);
+        }
+
+        .card-back{
+            transform: rotateY(180deg);
+        }
+
+        .card-front, .card-back{
+            text-align: center;
+            position:  absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 10px;
+            background-image: radial-gradient(circle, rgb(143, 93, 93), rgb(133, 97, 97));
+        }
+
+        .card-front{
+            background-color: grey;
+            color: black;
+        }
+
+        .card-back{
+            background-color: grey;
+            color: black;
+        }
+
+        .bio{
+            padding: 15%;
+            text-align: center;
+            color: #000000d5;
+        }
+
+        a{
+            color:rgb(187, 181, 169);
+        }
+
+        a:hover{
+            color:lightblue;
+        }
+
+        button{
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.623);
+            padding: 5px;
+            border: none;
+            font-size: large;
+        }
+
+        button:hover{
+            color:blue;
+        }
+
+        button:focus{
+            outline: 3px solid rgb(240, 184, 152);
+        }
+    </style>
+    <title>Your Name Business Card</title>
+</head>
+<body>
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <img src="profile.jpg" style="width: 200px; border-radius: 75%; margin-top: 20px">
+                <h2> Edwin Mendez </h2>
+                <h3> Software Engineer</h3>
+                <a href="https://github.com/Edwinm13m"> Github Link </a>
+                <p style="text-align: center; color: rgba(255, 255, 255, 0.623); margin-top: 100px;"> Hover To Flip</p>
+            </div>
+
+            <div class="card-back">
+                <div class="bio"> My name is Edwin Mendez, I am a computer sience major at Cal State Dominugez Hills. I love playing drums, basket and I just got into scoccer. 
+                My goal is to gradudate this year and hopefully find a job in game development.
+                </div>
+
+                <h3>
+                    Email: edwinmen13@yahoo.com <br>
+                    Phone Number: (562)-400-900
+                    <a href="mailto:edwinmen13@yahoo.com">
+                        <button> Email Me</button>
+                    </a>
+                </h3>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
